@@ -45,6 +45,6 @@ title('Loop-Zhang distortion');
 
 % Display lambda giving the minimum distortion
 [minimum_distortion,index] = min(dist);
-lambda_min = lambda(index);
+lambda_min = lambda(index)
 minimum_distortion;
 
